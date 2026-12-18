@@ -6,3 +6,4 @@
 - 📸 إنستغرام: ufbdgs8452_
 - 𝕏 إكس: KHD1977
 - 🔗 صفحة كل الروابط: https://twhvua6d.github.io
+- 📦 كتالوج المنتجات الكامل (عربي / English): https://github.com/TWHVUA6D/TWHVUA6D/blob/main/CATALOG.md
